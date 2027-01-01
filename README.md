@@ -6,23 +6,7 @@ A hands-on Python workspace where I explore public APIs, experiment with real-wo
 
 This isn't a collection of copied API examples. Every experiment is an opportunity to understand something new: HTTP requests, JSON responses, endpoints, parameters, status codes, error handling, and working with external services.
 
-**One API at a time. One experiment at a time.**
 
----
-
-## 📊 Repository Overview
-
-[![GitHub Stars](https://img.shields.io/github/stars/Sufyan-m/api-playground?style=for-the-badge&logo=github&label=Stars)](https://github.com/Sufyan-m/api-playground/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Sufyan-m/api-playground?style=for-the-badge&logo=github&label=Forks)](https://github.com/Sufyan-m/api-playground/forks)
-[![Last Commit](https://img.shields.io/github/last-commit/Sufyan-m/api-playground?style=for-the-badge&logo=git&label=Last%20Commit)](https://github.com/Sufyan-m/api-playground/commits/main)
-[![Issues](https://img.shields.io/github/issues/Sufyan-m/api-playground?style=for-the-badge&logo=github&label=Issues)](https://github.com/Sufyan-m/api-playground/issues)
-[![Top Language](https://img.shields.io/github/languages/top/Sufyan-m/api-playground?style=for-the-badge&logo=python&label=Language)](https://github.com/Sufyan-m/api-playground)
-[![Repository Size](https://img.shields.io/github/repo-size/Sufyan-m/api-playground?style=for-the-badge&logo=github&label=Size)](https://github.com/Sufyan-m/api-playground)
-
-![Python](https://img.shields.io/badge/Python-Learning%20%26%20Building-3776AB?style=flat-square&logo=python&logoColor=white)
-![Requests](https://img.shields.io/badge/HTTP-Requests-2CA5E0?style=flat-square)
-![JSON](https://img.shields.io/badge/Data-JSON-000000?style=flat-square&logo=json&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Actively%20Learning-brightgreen?style=flat-square)
 
 ---
 
@@ -266,5 +250,5 @@ This repository is one part of that journey.
 <p align="center">
   <b>Built with Python, curiosity, and a lot of experimentation.</b>
   <br>
-  <sub>One experiment at a time. 🚀</sub>
+  
 </p>
