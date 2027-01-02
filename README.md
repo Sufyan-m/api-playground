@@ -6,7 +6,7 @@ A hands-on Python workspace where I explore public APIs, experiment with real-wo
 
 This isn't a collection of copied API examples. Every experiment is an opportunity to understand something new: HTTP requests, JSON responses, endpoints, parameters, status codes, error handling, and working with external services.
 
-[🧪 Jump to the current experiment](#current-experiments) · [Project page source](./docs/index.html) · [Browse the Python code](./03_cryptocurrency_market_data/01_binance_crypto_price.py)
+
 
 ---
 
@@ -42,7 +42,7 @@ The goal isn't to build 50 scripts as quickly as possible. It's to understand wh
 
 The script accepts a trading pair such as `BTCUSDT`, requests its ticker information, and displays the returned symbol and price.
 
-It is a small read-only market-data experiment, not a trading application. It also uses a 10-second timeout and reports invalid pairs or network errors instead of printing a traceback.
+It is a small read-only market-data experiment, not a trading application.
 
 [Binance API Documentation](https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints)
 
@@ -86,10 +86,6 @@ Experiments are organized into 15 categories so that related APIs and scripts st
 
 The tools may evolve as I explore more APIs and concepts.
 
-## 🌐 The Project Page
-
-The small static project page is in `docs/`. To publish it, open **Settings → Pages**, select **GitHub Actions** as the build source, and save. Then run the **Deploy API Playground** workflow from the Actions tab. Later website-file pushes can be deployed from the same workflow.
-
 ## 🚀 Getting Started
 
 Want to explore an experiment locally?
@@ -125,7 +121,7 @@ python 03_cryptocurrency_market_data/01_binance_crypto_price.py
 For example:
 
 ```text
-Enter crypto pair (e.g. BTCUSDT):
+Enter Crypto Pair (e.g. BTCUSDT):
 ```
 
 Try `BTCUSDT`, `ETHUSDT`, or another supported Binance trading pair.
@@ -148,10 +144,6 @@ api-playground/
 │
 ├── 03_cryptocurrency_market_data/
 │   └── 01_binance_crypto_price.py
-├── docs/
-│   ├── app.js
-│   ├── index.html
-│   └── styles.css
 │
 ├── 04_currency_stock_market_data/
 ├── 05_weather_air_quality/
@@ -165,7 +157,6 @@ api-playground/
 ├── 13_food_nutrition/
 ├── 14_health_fitness_information/
 ├── 15_fun_trivia_animals/
-├── .github/workflows/pages.yml
 │
 └── README.md
 ```
@@ -206,8 +197,7 @@ This playground will grow through individual experiments rather than one oversiz
 - [x] Create a dedicated API experimentation repository.
 - [x] Organize the workspace into 15 API categories.
 - [x] Add the first Binance price-checking experiment.
-- [x] Add request timeouts and useful error messages to the first experiment.
-- [x] Create a small project page to show current work and possible next experiments.
+- [ ] Improve the first experiment with request timeouts and error handling.
 - [ ] Explore more public APIs across different categories.
 - [ ] Document interesting endpoints and response structures.
 - [ ] Build a collection of 50+ practical API experiments.
